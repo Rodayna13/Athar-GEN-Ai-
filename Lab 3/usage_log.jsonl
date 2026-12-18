@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-18T12:32:15+00:00", "model": "openai/gpt-oss-20b", "prompt_tokens": 74, "completion_tokens": 1941, "total_tokens": 2015, "cached_tokens": 0, "cost_usd": null, "latency_s": 2.727, "prompt_preview": "Explain dependency injection", "dry_run": false}
+{"timestamp": "2026-12-18T12:35:09+00:00", "model": "gpt-4o-mini", "prompt_tokens": 7, "completion_tokens": 14, "total_tokens": 21, "cached_tokens": 0, "cost_usd": 9.450000000000001e-06, "latency_s": 0.201, "prompt_preview": "hi", "dry_run": true}

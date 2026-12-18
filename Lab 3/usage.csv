@@ -1,0 +1,2 @@
+﻿timestamp,model,prompt_tokens,completion_tokens,total_tokens,cached_tokens,cost_usd,latency_s,prompt_preview,dry_run
+2026-12-18T12:32:15+00:00,openai/gpt-oss-20b,74,1941,2015,0,,2.727,Explain dependency injection,False
