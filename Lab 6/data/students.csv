@@ -1,0 +1,31 @@
+student_id,name,department,math,programming,physics,english
+S1001,Omar Said,Business,70,51,52,76
+S1002,Sara Mahmoud,Business,82,65,80,70
+S1003,Youssef Mahmoud,Business,45,34,39,34
+S1004,Mariam Adel,Computer Science,91,83,68,72
+S1005,Ahmed Zaki,Computer Science,88,88,82,71
+S1006,Nour Hassan,Engineering,71,48,53,57
+S1007,Karim Gamal,Computer Science,57,48,56,65
+S1008,Hana Said,Computer Science,91,91,93,79
+S1009,Mostafa Mahmoud,Engineering,75,55,71,54
+S1010,Laila Fathy,Business,90,86,82,93
+S1011,Ali Kamal,Engineering,64,61,59,57
+S1012,Dina Said,Engineering,100,87,82,98
+S1013,Hassan Gamal,Business,59,72,63,58
+S1014,Salma Mahmoud,Computer Science,84,81,73,92
+S1015,Tarek Said,Business,64,52,72,53
+S1016,Rana Gamal,Engineering,100,100,88,88
+S1017,Khaled Samir,Engineering,89,92,99,88
+S1018,Yasmin Mahmoud,Business,49,56,55,36
+S1019,Ibrahim Nabil,Engineering,51,54,59,47
+S1020,Farida Adel,Engineering,59,48,62,59
+S1021,Adam Zaki,Computer Science,55,41,46,64
+S1022,Malak Said,Engineering,55,60,60,75
+S1023,Ziad Mahmoud,Computer Science,75,73,78,69
+S1024,Jana Adel,Engineering,46,60,51,49
+S1025,Amr Adel,Computer Science,77,75,78,77
+S1026,Reem Fathy,Computer Science,59,70,62,49
+S1027,Seif Nabil,Computer Science,50,59,63,57
+S1028,Nada Zaki,Business,73,91,96,85
+S1029,Bassel Hassan,Business,96,93,96,90
+S1030,Heba Adel,Business,77,77,68,80
